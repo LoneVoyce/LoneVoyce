@@ -1,7 +1,12 @@
 ## Hi there 👋
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&duration=3000&pause=1000&color=39FF14&center=true&vCenter=true&width=600&lines=Hi%2C+my+name+is+LoneVoyce" />
+</p>
+
+
 # 💫 About Me:
-I am currently a student pursuing degree on Computer Science and is well versed on full stack web development and learning defensive security and learning on the same
+I am currently a student pursuing a degree in Computer Science and am well versed in full-stack web development and learning defensive security and learning on the same
 
 
 ## 🌐 Socials:
