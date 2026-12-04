@@ -6,7 +6,7 @@
 
 
 # 💫 About Me:
-I am currently a student pursuing a degree in Computer Science and am well versed in full-stack web development and learning defensive security and learning on the same
+I am currently a student pursuing a degree in Computer Science and am well versed in full-stack web development and learning defensive security 
 
 
 ## 🌐 Socials:
